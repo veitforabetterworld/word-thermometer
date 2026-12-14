@@ -1,0 +1,6 @@
+[submodule "hardware/ws2812b-snap-panel"]
+	path = hardware/ws2812b-snap-panel
+	url = https://github.com/veitforabetterworld/ws2812b-snap-panel.git
+[submodule "tools/kicad"]
+	path = tools/kicad
+	url = https://github.com/veitforabetterworld/pcb-fab-tools.git

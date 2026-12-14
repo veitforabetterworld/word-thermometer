@@ -1,0 +1,7 @@
+# OpenSCAD-Export lokal
+*.3mf
+# Arduino
+build/
+
+# pcb-fab-tools: erzeugte Dateien (python tools/kicad/pft.py stl)
+build/
